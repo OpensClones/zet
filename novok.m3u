@@ -53,25 +53,22 @@ http://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="Че", Че!
 https://a3285276876-zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/video_800x450_avc1/playlist.m3u8
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="russky-bestseller", Русский Бестселлер
-http://stream.mcquack.net/208/index.m3u8
+http://1.1usd.tv/ch115/mono.m3u8?token=1usdtv_280368.v2_x6EDM0cAIsDWeBxuUn4jYdO1icI2YatFMOqBJ8V_qvQ9BZlUOgpFswP9KrOc01A6mBo_xuHZOZKVzDvIT6s
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="russky-roman", Русский Роман
-http://stream.mcquack.net/266/index.m3u8
+http://1.1usd.tv/ch132/mono.m3u8?token=1usdtv_280368.v2_iZARScpLgz28A0Vr2ZbeXae3_EfSidiZSzRq3cSGBv6K6-NJI3UZKg5fy3zlEhzdQPcHau9pfTCuSOBJz8Y
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="russky-detektiv", Русский Детектив
 http://stream.mcquack.net/204/index.m3u8
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="smotrim-100-prazdnik", Усадьба
 http://stream.mcquack.net/211/index.m3u8
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="domkino", ДОМ КИНО
-http://stream.mcquack.net/236/index.m3u8
+http://1.1usd.tv/ch078/mono.m3u8?token=1usdtv_280368.v2_3TcY6c89Fe0HMe_kSOmJOi8DyvQr-WNVxNr9bgCGBkZe16tI4QkTR3m4Uwztmw9N9Fg0PDe2RlCsJqP6vQ
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="domkino-premium", ДОМ КИНО ПРЕМИУМ
 http://stream.mcquack.net/108/index.m3u8
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="indiyskoe-kino", Индийское кино
-http://stream.mcquack.net/104/index.m3u8
-#EXTINF:-1 tvg-id="Dushevnoe.ru@HD",Dushevnoe HD (1080p)
+http://1.1usd.tv/ch461/mono.m3u8?token=1usdtv_280368.v2_eaEvx-Pgo3LB3l_vDyAY9HWQl3OEAgtsF4PzUPkkgh84d7PpJvLqxaAWZEd1ELG53OAPXxhvtUBX9zWiNXU
+#EXTINF:-1 tvg-id="Dushevnoe.ru@HD", Dushevnoe HD (1080p)
 http://stream.mcquack.net/213/index.m3u8
-#EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD",Mosfilm Gold Collection (576p)
+#EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD", Mosfilm Gold Collection (576p)
 http://stream.mcquack.net/369/index.m3u8
-#EXTINF:-1 tvg-id="Nashe.ru@HD",Nashe HD (576p)
+#EXTINF:-1 tvg-id="Nashe.ru@HD", Nashe HD (576p)
 http://stream.mcquack.net/217/index.m3u8
-
-
-
