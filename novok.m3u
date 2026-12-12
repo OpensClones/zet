@@ -1,47 +1,47 @@
 ﻿#EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz"
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="pervy-pl4", Первый канал
+#EXTINF:-1 group-title="Федеральные" tvg-id="pervy-pl4", Первый канал
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_1TV_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="rossia1-pl4", Россия 1
+#EXTINF:-1 group-title="Федеральные" tvg-id="rossia1-pl4", Россия 1
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_RUSSIA1_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png", Матч!
+#EXTINF:-1 group-title="Федеральные" tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png", Матч!
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_MATCH_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="ntv-pl4", НТВ
+#EXTINF:-1 group-title="Федеральные" tvg-id="ntv-pl4", НТВ
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R03_NTV_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="5kanal-ru-pl4" tvg-logo="https://iptvx.one/picons/5kanal-ru.png", Пятый канал
+#EXTINF:-1 group-title="Федеральные" tvg-id="5kanal-ru-pl4" tvg-logo="https://iptvx.one/picons/5kanal-ru.png", Пятый канал
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_5TV_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="kultura-pl4" tvg-logo="https://iptvx.one/picons/kultura.png", Россия К
+#EXTINF:-1 group-title="Федеральные" tvg-id="kultura-pl4" tvg-logo="https://iptvx.one/picons/kultura.png", Россия К
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="rossia-24", Россия 24
+#EXTINF:-1 group-title="Федеральные" tvg-id="rossia-24", Россия 24
 https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_RUSSIA24/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="karusel-pl4" tvg-logo="https://iptvx.one/picons/karusel.png", Карусель
+#EXTINF:-1 group-title="Федеральные" tvg-id="karusel-pl4" tvg-logo="https://iptvx.one/picons/karusel.png", Карусель
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="otr-pl4", ОТР
+#EXTINF:-1 group-title="Федеральные" tvg-id="otr-pl4", ОТР
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_OTR_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="tvcentr-pl4", ТВЦ
+#EXTINF:-1 group-title="Федеральные" tvg-id="tvcentr-pl4", ТВЦ
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_TVC_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="rentv-pl4", РЕН ТВ
+#EXTINF:-1 group-title="Федеральные" tvg-id="rentv-pl4", РЕН ТВ
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_RENTV_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="spas-pl2", СПАС
+#EXTINF:-1 group-title="Федеральные" tvg-id="spas-pl2", СПАС
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_SPAS/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="sts-pl4" tvg-logo="https://iptvx.one/picons/sts.png", СТС
+#EXTINF:-1 group-title="Федеральные" tvg-id="sts-pl4" tvg-logo="https://iptvx.one/picons/sts.png", СТС
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_STS_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="domashny-pl4" tvg-logo="https://iptvx.one/picons/domashny-int.png", Домашний
+#EXTINF:-1 group-title="Федеральные" tvg-id="domashny-pl4" tvg-logo="https://iptvx.one/picons/domashny-int.png", Домашний
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="tv3-ru-pl4", ТВ3
+#EXTINF:-1 group-title="Федеральные" tvg-id="tv3-ru-pl4", ТВ3
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_TV3_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="piatnica-pl4", Пятница!
+#EXTINF:-1 group-title="Федеральные" tvg-id="piatnica-pl4", Пятница!
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="zvezda-pl4", Звезда
+#EXTINF:-1 group-title="Федеральные" tvg-id="zvezda-pl4", Звезда
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="mir-pl4" tvg-logo="https://iptvx.one/picons/mir.png", МИР
+#EXTINF:-1 group-title="Федеральные" tvg-id="mir-pl4" tvg-logo="https://iptvx.one/picons/mir.png", МИР
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_MIR_KEMOBL/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="tnt-int-cis" tvg-logo="https://iptvx.one/picons/tnt.png", ТНТ
+#EXTINF:-1 group-title="Федеральные" tvg-id="tnt-int-cis" tvg-logo="https://iptvx.one/picons/tnt.png", ТНТ
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_TNT_NVKZ/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="muztv-pl4" tvg-logo="https://iptvx.one/picons/muztv.png", МУЗ ТВ
+#EXTINF:-1 group-title="Федеральные" tvg-id="muztv-pl4" tvg-logo="https://iptvx.one/picons/muztv.png", МУЗ ТВ
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_MUZTV_KEMOBL/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="10kanal-novokuzneck" tvg-logo="https://iptvx.one/picons/10kanal-novokuzneck.png", 10 канал (Новокузнецк)
+#EXTINF:-1 group-title="Федеральные" tvg-id="10kanal-novokuzneck" tvg-logo="https://iptvx.one/picons/10kanal-novokuzneck.png", 10 канал (Новокузнецк)
 http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_DESYATKA/variant.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК", Кузбасс Первый
+#EXTINF:-1 group-title="Федеральные", Кузбасс Первый
 #EXTVLCOPT:http-user-agent=HlsWinkPlayer
 https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_GTRK/variant.m3u8
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="ntv-xit", НТВ ХИТ
@@ -54,21 +54,35 @@ http://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 https://a3285276876-zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/video_800x450_avc1/playlist.m3u8
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="russky-bestseller", Русский Бестселлер
 http://1.1usd.tv/ch115/mono.m3u8?token=1usdtv_280368.v2_x6EDM0cAIsDWeBxuUn4jYdO1icI2YatFMOqBJ8V_qvQ9BZlUOgpFswP9KrOc01A6mBo_xuHZOZKVzDvIT6s
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="russky-roman", Русский Роман
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="russky-roman", Русский Роман HD
 http://1.1usd.tv/ch132/mono.m3u8?token=1usdtv_280368.v2_iZARScpLgz28A0Vr2ZbeXae3_EfSidiZSzRq3cSGBv6K6-NJI3UZKg5fy3zlEhzdQPcHau9pfTCuSOBJz8Y
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="russky-roman", Русский Роман
+http://vod.tuva.ru/rusroman/index.m3u8
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="russky-detektiv", Русский Детектив
-http://stream.mcquack.net/204/index.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="smotrim-100-prazdnik", Усадьба
-http://stream.mcquack.net/211/index.m3u8
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="domkino", ДОМ КИНО
-http://1.1usd.tv/ch078/mono.m3u8?token=1usdtv_280368.v2_3TcY6c89Fe0HMe_kSOmJOi8DyvQr-WNVxNr9bgCGBkZe16tI4QkTR3m4Uwztmw9N9Fg0PDe2RlCsJqP6vQ
-#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="domkino-premium", ДОМ КИНО ПРЕМИУМ
-http://stream.mcquack.net/108/index.m3u8
+http://185.229.235.30:8005/udp/225.15.3.205:2345
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="smotrim-100-lubov", Смотрим 100% Любовьᴴᴰ
+https://stream.smotrim.ru/hls3/fasttv01/playlist.m3u8?entity=channel&id=394&sign=c87e698e917734d17feb8a476630eb24
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="smotrim-100-prazdnik", Смотрим 100% Праздникᴴᴰ
+https://stream.smotrim.ru/hls3/fasttv04/playlist.m3u8?entity=channel&id=399&sign=8e6c4c2402fda78775905b18525359fa
 #EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="indiyskoe-kino", Индийское кино
 http://1.1usd.tv/ch461/mono.m3u8?token=1usdtv_280368.v2_eaEvx-Pgo3LB3l_vDyAY9HWQl3OEAgtsF4PzUPkkgh84d7PpJvLqxaAWZEd1ELG53OAPXxhvtUBX9zWiNXU
-#EXTINF:-1 tvg-id="Dushevnoe.ru@HD", Dushevnoe HD (1080p)
-http://stream.mcquack.net/213/index.m3u8
-#EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD", Mosfilm Gold Collection (576p)
-http://stream.mcquack.net/369/index.m3u8
-#EXTINF:-1 tvg-id="Nashe.ru@HD", Nashe HD (576p)
-http://stream.mcquack.net/217/index.m3u8
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="domkino", ДОМ КИНО
+http://1.1usd.tv/ch078/mono.m3u8?token=1usdtv_280368.v2_3TcY6c89Fe0HMe_kSOmJOi8DyvQr-WNVxNr9bgCGBkZe16tI4QkTR3m4Uwztmw9N9Fg0PDe2RlCsJqP6vQ
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="dorama", Дорама
+http://109.248.236.51/dorama/video.m3u8
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="belarus2", Беларусь 2 HD
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus2.smil/chunklist_b5160000_sleng.m3u8
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК", Беларусь 3 HD
+https://edge50.dc.beltelecom.by/ngtrk/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="nashe-novoe-kino", Наше новое кино
+http://185.46.16.239:8000/Nickelodeon
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="tv21plus", ТВ21+
+https://rt-nw-murm-htlive.cdn.ngenix.net/hls/CH_R01_TV21PLUS/variant.m3u8
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-id="sovkino", Советское кино
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1 group-title="НОВОКУЗНЕЦК" tvg-logo="http://picons.cmshulk.com/picons/132672.png", RT Doc HD
+https://cdn-01.bonus-tv.ru/rtdoc/playlist.m3u8
+#EXTINF:-1 group-title="ANTENNA" tvg-id="ANTENNAComedy.ru@HD", ANT Comedy
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 group-title="ANTENNA" tvg-id="ANTENNAAdventure.ru@HD", ANT Приключения
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
