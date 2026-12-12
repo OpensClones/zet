@@ -169,7 +169,7 @@ https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=_1
 #EXTINF:-1 group-title="Rutube (VPN)", Кинолаффка
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/3b7d1499da9396462bfd17282d758d30/index.m3u8?s=-TNFuLlhvCfnybf7QxQbEw&e=2096975770&scheme=https
-#EXTINF:-1 group-title="Rutube (VPN)", Кино и Жизнь
+#EXTINF:-1 group-title="Кино и Сериалы" tvg-id="kino-i-zhizn", Кино и Жизнь
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=TsUAooeh8cp-aOJqj27QbA&e=2096975770&scheme=https
 #EXTINF:-1 group-title="Rutube (VPN)", Fox
@@ -472,9 +472,6 @@ https://bl.rutube.ru/livestream/3fd26103b82508289ef7b7f60c77d9c8/index.m3u8?s=Zg
 #EXTINF:-1 group-title="Rutube (VPN)", АСТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/df0faa92ca3f1d7df057c202fd4b21c4/index.m3u8?s=Jve-LJLd-BJ8A0xV8KYaHA&e=2096976011&scheme=https
-#EXTINF:-1 group-title="Rutube (VPN)", 10 канал
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?s=w2vjz9nAcJ7HLoFr6oErJA&e=2096976012&scheme=https
 #EXTINF:-1 group-title="Rutube (VPN)", Канал 12
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=cDuLTPWzJArAVQk2k-7HhA&e=2096976012&scheme=https
