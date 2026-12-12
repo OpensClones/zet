@@ -1,13 +1,51 @@
-#EXTM3U
+#EXTM3U url-tvg="https://iptvx.one/epg/epg.xml.gz"
+#EXTINF:-1 group-title="Федеральные" tvg-id="pervy-pl4", Первый канал
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_1TV_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="rossia1-pl4", Россия 1
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_RUSSIA1_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="match-tv" tvg-logo="https://iptvx.one/picons/match-tv.png", Матч!
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_MATCH_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="ntv-pl4", НТВ
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R03_NTV_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="5kanal-ru-pl4" tvg-logo="https://iptvx.one/picons/5kanal-ru.png", Пятый канал
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_5TV_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="kultura-pl4" tvg-logo="https://iptvx.one/picons/kultura.png", Россия К
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_ROSSIAK_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="rossia-24", Россия 24
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_RUSSIA24/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="karusel-pl4" tvg-logo="https://iptvx.one/picons/karusel.png", Карусель
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="otr-pl4", ОТР
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_OTR_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="tvcentr-pl4", ТВЦ
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_TVC_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="rentv-pl4", РЕН ТВ
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_RENTV_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="spas-pl2", СПАС
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_SPAS/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="sts-pl4" tvg-logo="https://iptvx.one/picons/sts.png", СТС
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R02_STS_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="domashny-pl4" tvg-logo="https://iptvx.one/picons/domashny-int.png", Домашний
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R04_DOMASHNY_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="tv3-ru-pl4", ТВ3
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_TV3_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="piatnica-pl4", Пятница!
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_FRIDAY_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="zvezda-pl4", Звезда
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R03_ZVEZDA_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="mir-pl4" tvg-logo="https://iptvx.one/picons/mir.png", МИР
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_MIR_KEMOBL/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="tnt-int-cis" tvg-logo="https://iptvx.one/picons/tnt.png", ТНТ
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_TNT_NVKZ/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="muztv-pl4" tvg-logo="https://iptvx.one/picons/muztv.png", МУЗ ТВ
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_MUZTV_KEMOBL/variant.m3u8
+#EXTINF:-1 group-title="Федеральные" tvg-id="10kanal-novokuzneck" tvg-logo="https://iptvx.one/picons/10kanal-novokuzneck.png", 10 канал (Новокузнецк)
+http://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_DESYATKA/variant.m3u8
+#EXTINF:-1 group-title="Федеральные", Кузбасс Первый
+#EXTVLCOPT:http-user-agent=HlsWinkPlayer
+https://rt-sib-nvkz-htlive.cdn.ngenix.net/hls/CH_R01_GTRK/variant.m3u8
 
 
-
-#EXTINF:-1, Россия 24
-https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
-#EXTINF:-1, Россия-К
-https://live.smotrim.ru/vgtrk/0/kultura-hd/track_105_319a299f/chunklist.m3u8
-#EXTINF:-1, Россия 1
-https://live.smotrim.ru/vgtrk/0/russia1-hd/1080p.m3u8
 
 #EXTINF:-1 ,НТВ Хит
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36 OPR/115.0.0.0
@@ -86,10 +124,10 @@ https://bl.rutube.ru/livestream/988ec7330fa38c8a1e5980ba7d02dbbe/index.m3u8?s=7a
 https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=UzVG9uKUN9MaTW7Qs-mmWw&e=2096975743&scheme=https
 #EXTINF:-1 group-title="Rutube (VPN)",Документалки и шоу
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=JafWrYK9xJfvAtfrAuNZ6Q&e=2096975745&scheme=https
+https://bl.rutube.ru/livestream/eddcc86d1dee0b5def546ea388eb38ea/index.m3u8?s=JafWrYK9xJfvAtfrAuNZ6Q&e=2097019547&scheme=https
 #EXTINF:-1 group-title="Rutube (VPN)",Animal Planet
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
-https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=IxAA4HoyKPbjc8HqKcDOCA&e=2096975746&scheme=https
+https://bl.rutube.ru/livestream/4004c8f6817b9ae1bd0d418905ae2b02/index.m3u8?s=***&e=2096975746&scheme=https
 #EXTINF:-1 group-title="Rutube (VPN)",Discovery Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
 https://bl.rutube.ru/livestream/6422d62f7e1f87bc3aec45b462cd89ea/index.m3u8?s=mDi_gk_E5MLDfvXPxdv3Vw&e=2096975747&scheme=https
